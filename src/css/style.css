@@ -48,6 +48,13 @@ body {
     height: 35px;
 }
 
+.text-box {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
 .heading-primary {
     color: #fff;
     text-transform: uppercase;
@@ -58,6 +65,8 @@ body {
     font-size: 60px;
     font-weight: 400;
     letter-spacing: 35px;
+
+    animation-name: moveInLeft
 }
 
 .heading-primary-sub {
@@ -66,9 +75,20 @@ body {
     font-weight: 700;
     letter-spacing: 17.4px;
 }
-.text-box {
-    position: absolute;
-    top: 40%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+
+@keyframes moveInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-100px)
+    }
+    80% {
+
+    }
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
 }
+
+
+

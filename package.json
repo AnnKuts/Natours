@@ -1,0 +1,23 @@
+{
+  "name": "natours",
+  "version": "1.0.0",
+  "description": "website for ordering tours",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/AnnKuts/Natours.git"
+  },
+  "author": "AnnKuts",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AnnKuts/Natours/issues"
+  },
+  "homepage": "https://github.com/AnnKuts/Natours#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node": "^24.2.0"
+  }
+}
