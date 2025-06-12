@@ -4,10 +4,9 @@
   "description": "website for ordering tours",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon backend/app.js",
-    "start:backend": "node backend/app.js",
-    "start": "npm run start:backend",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon backend/server.js",
+    "start:backend": "node backend/server.js",
+    "start": "npm run start:backend"
   },
   "repository": {
     "type": "git",
