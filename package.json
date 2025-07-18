@@ -4,7 +4,9 @@
   "description": "website for ordering tours",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon backend/server.js",
+    "start:backend": "node backend/server.js",
+    "start": "npm run start:backend"
   },
   "repository": {
     "type": "git",
@@ -17,7 +19,12 @@
   },
   "homepage": "https://github.com/AnnKuts/Natours#readme",
   "dependencies": {
+    "dotenv": "^16.5.0",
     "express": "^5.1.0",
+    "morgan": "^1.10.0",
     "node": "^24.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
   }
 }
