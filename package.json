@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "nodemon backend/server.js",
     "start:backend": "node backend/server.js",
-    "start": "npm run start:backend"
+    "start": "npm run start:backend",
+    "start:prod" : "NODE_ENV=production node backend/server.js"
   },
   "repository": {
     "type": "git",
